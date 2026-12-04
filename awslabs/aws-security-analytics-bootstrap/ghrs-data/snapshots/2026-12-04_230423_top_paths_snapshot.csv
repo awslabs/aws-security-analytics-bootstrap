@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/awslabs/aws-security-analytics-bootstrap,77,26
+/awslabs/aws-security-analytics-bootstrap/actions,39,3
+/awslabs/aws-security-analytics-bootstrap/activity,17,4
+/awslabs/aws-security-analytics-bootstrap/pull/15,14,3
+/awslabs/aws-security-analytics-bootstrap/blob/main/AWSSecurityAnalyticsBootstrap/docs/img/architecture/MultiAccount.png,11,4
+/awslabs/aws-security-analytics-bootstrap/blob/main/AWSSecurityAnalyticsBootstrap/sql/dml/analytics/vpcflow/vpcflow_demo_queries.sql,11,4
+/awslabs/aws-security-analytics-bootstrap/issues,10,6
+/awslabs/aws-security-analytics-bootstrap/blob/main/LICENSE,10,5
+/awslabs/aws-security-analytics-bootstrap/blob/main/NOTICE,10,5
+/awslabs/aws-security-analytics-bootstrap/blob/main/AWSSecurityAnalyticsBootstrap/sql/ddl/create_tables/create_cloudtrail_table.sql,10,4
