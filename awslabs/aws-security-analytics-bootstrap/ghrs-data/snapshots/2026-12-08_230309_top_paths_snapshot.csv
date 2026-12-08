@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/awslabs/aws-security-analytics-bootstrap,85,30
+/awslabs/aws-security-analytics-bootstrap/activity,17,5
+/awslabs/aws-security-analytics-bootstrap/actions,16,3
+/awslabs/aws-security-analytics-bootstrap/issues,13,7
+/awslabs/aws-security-analytics-bootstrap/pull/15,13,3
+/awslabs/aws-security-analytics-bootstrap/blob/main/AWSSecurityAnalyticsBootstrap/docs/img/architecture/MultiAccount.png,12,4
+/awslabs/aws-security-analytics-bootstrap/blob/main/AWSSecurityAnalyticsBootstrap/sql/dml/analytics/vpcflow/vpcflow_demo_queries.sql,12,4
+/awslabs/aws-security-analytics-bootstrap/pulls,11,3
+/awslabs/aws-security-analytics-bootstrap/blob/main/NOTICE,10,4
+/awslabs/aws-security-analytics-bootstrap/commit/f7b8795c25bd26c594277e042938e905076313da,10,3
