@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/awslabs/aws-security-analytics-bootstrap,90,43
+/awslabs/aws-security-analytics-bootstrap/actions,29,3
+/awslabs/aws-security-analytics-bootstrap/activity,18,5
+/awslabs/aws-security-analytics-bootstrap/pulls,16,4
+/awslabs/aws-security-analytics-bootstrap/blob/main/AWSSecurityAnalyticsBootstrap/docs/img/architecture/SingleAccount.png,13,7
+/awslabs/aws-security-analytics-bootstrap/blob/main/AWSSecurityAnalyticsBootstrap/cfn/Athena_infra_setup.yml,13,5
+/awslabs/aws-security-analytics-bootstrap/pull/15,13,3
+/awslabs/aws-security-analytics-bootstrap/pull/17,12,3
+/awslabs/aws-security-analytics-bootstrap/blob/main/AWSSecurityAnalyticsBootstrap/sql/dml/analytics/cloudtrail/cloudtrail_demo_queries.sql,11,4
+/awslabs/aws-security-analytics-bootstrap/issues,11,4
